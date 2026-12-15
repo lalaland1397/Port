@@ -499,6 +499,10 @@ section {
     color: #10b981;
 }
 
+.project-link {
+    margin-top: 1rem;
+}
+
 /* Experience Section */
 .timeline {
     position: relative;
@@ -582,10 +586,8 @@ section {
 }
 
 .contact-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    align-items: start;
+    max-width: 720px;
+    margin-inline: auto;
 }
 
 .contact-info h3 {
@@ -669,38 +671,6 @@ section {
     color: #2563eb;
     font-size: 1.2rem;
     width: 20px;
-}
-
-.contact-form {
-    background: white;
-    padding: 2rem;
-    border-radius: 16px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-.form-group {
-    margin-bottom: 1.5rem;
-}
-
-.form-group input,
-.form-group textarea {
-    width: 100%;
-    padding: 12px;
-    border: 2px solid #e2e8f0;
-    border-radius: 8px;
-    font-size: 1rem;
-    transition: border-color 0.3s ease;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: #2563eb;
-}
-
-.form-group textarea {
-    resize: vertical;
-    min-height: 120px;
 }
 
 /* Footer */

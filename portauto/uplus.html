@@ -3,17 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>테스트 자동화 엔지니어 포트폴리오</title>
+    <title>자동화 포트폴리오</title>
     <meta name="description" content="테스트 자동화가 필요한 이유, 도구/아키텍처, Python 선정 근거, 구현 허들, Jenkins 파이프라인, 대표 테스트케이스, 로드맵" />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./portfolio-detail.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet" />
   </head>
-  <body>
+  <body class="portfolio-detail automation">
     <header class="site-header">
       <div class="container header-inner">
-        <h1 class="title">박성호 테스트 자동화 포트폴리오</h1>
+        <h1 class="title">자동화 포트폴리오</h1>
         <p class="subtitle">품질 게이트 설계 · 파이프라인 자동화 · 플래키 제거 · 커버리지/속도 최적화</p>
         <div class="header-actions">
           <button id="themeToggle" class="btn" aria-label="테마 전환">🌙 다크모드</button>
@@ -24,11 +25,9 @@
         <ul>
           <li><a href="#sec-1">1. 테스트 자동화가 필요한 이유</a></li>
           <li><a href="#sec-2">2. 테스트 도구(프레임워크·언어·아키텍처)</a></li>
-          <li><a href="#sec-3">3. Python 선정 이유와 장단점</a></li>
+          <li><a href="#sec-3">3. Python 장단점</a></li>
           <li><a href="#sec-4">4. 테스트케이스 구현 시 허들</a></li>
-          <li><a href="#sec-5">5. 테스트 시스템: Jenkins 활용</a></li>
-          <li><a href="#sec-6">6. 대표 테스트케이스 진행 순서</a></li>
-          <li><a href="#sec-7">7. 앞으로 더 해야 할 일</a></li>
+          <li><a href="#sec-5">5. 대표 테스트케이스 진행 순서</a></li>
         </ul>
       </nav>
     </header>
@@ -52,9 +51,9 @@
           <div>
             <h3>언어 · 프레임워크</h3>
             <ul>
-              <li><strong>언어</strong>: Python 3.11+</li>
-              <li><strong>프레임워크</strong>: Selenium, Appium and Playwright, Appium</li>
-              <li><strong>테스트플랫폼</strong>: Web, AOS, iOS</li>
+              <li><strong>언어</strong>: Python</li>
+              <li><strong>프레임워크</strong>: Selenium, Appium</li>
+              <li><strong>테스트플랫폼</strong>: AOS, iOS</li>
               <li><strong>E2E(웹/모바일)</strong>: 사용자의 실제 행동 흐름을 처음부터 끝까지 시뮬레이션하여 전체 시스템이 올바르게 동작하는지 확인</li>
             </ul>
           </div>
@@ -122,15 +121,10 @@ main.py
         </ul>
       </section>
 
-      <section id="sec-5">
-        <h2>5. 테스트 시스템: Jenkins 활용</h2>
-        <p>Jenkins → Sub → 로컬 배치 실행 → Test실행 → 리포트</p>
-        <!-- <pre class="code-block"><code>pipeline {} -->
-</code></pre>
-      </section>
 
-      <section id="sec-6">
-        <h2>6. 대표 테스트케이스 진행 순서 (커머스 결제 E2E)</h2>
+
+      <section id="sec-5">
+        <h2>5. 대표 테스트케이스 진행 순서 (커머스 결제 E2E)</h2>
         <ol>
           <li>로그인 → 로그인/비로그인 확인후 로그인실행후 로그아웃후 재로그인 동작</li>
           <li>마이페이지 → 나의 요금제 확인 및 금액, 혜택확인</li>
@@ -152,7 +146,7 @@ main.py
           <li>테스트 데이터 카탈로그/버저닝</li>
         </ul>
       </section> -->
-      <section class="hero-metrics" aria-label="핵심 성과">
+      <!-- <section class="hero-metrics" aria-label="핵심 성과">
         <h2>핵심 역할 · 성과 지표</h2>
         <ul class="pill-list">
           <li>리그레이션 재 설계</li>
@@ -165,7 +159,7 @@ main.py
           <div class="metric"><strong>2.0%</strong><span>플래키 비율</span></div>
           <div class="metric"><strong>×2/Weekly</strong><span>배포 빈도</span></div>
         </div>
-      </section>
+      </section> -->
 
     </main>
 

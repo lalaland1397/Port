@@ -75,6 +75,22 @@ body {
 .metric span { color: var(--muted); font-size: 12px; }
 
 section { margin-top: 28px; }
+
+.architecture-diagram {
+  margin: 16px 0 0;
+  break-inside: avoid;
+}
+
+.architecture-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.architecture-diagram figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+}
 h2 { margin: 0 0 10px; font-size: 20px; }
 h3 { margin: 10px 0 6px; font-size: 16px; }
 
@@ -93,4 +109,28 @@ h3 { margin: 10px 0 6px; font-size: 16px; }
   .content { padding-top: 0; }
 }
 
+
+.project-summary-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.project-summary-table caption {
+  margin-bottom: 8px;
+  color: var(--muted);
+  text-align: left;
+}
+
+.project-summary-table th,
+.project-summary-table td {
+  padding: 8px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.project-summary-table thead th {
+  background: var(--bg);
+}
 

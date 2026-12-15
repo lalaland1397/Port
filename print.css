@@ -1,0 +1,93 @@
+@page {
+    size: A4;
+    margin: 14mm;
+}
+
+.navbar,
+.hero-buttons,
+.hero-visual,
+.project-image,
+.project-link,
+.contact-toggle-btn,
+.footer {
+    display: none !important;
+}
+
+body {
+    color: #111827;
+    background: #fff;
+    font-size: 10pt;
+}
+
+section,
+.hero {
+    padding: 0 0 1rem;
+    background: #fff;
+}
+
+.hero {
+    display: block;
+    min-height: 0;
+    color: #111827;
+}
+
+.hero-title,
+.hero-title *,
+.hero-subtitle,
+.hero-description {
+    color: #111827;
+    background: none;
+    opacity: 1;
+}
+
+.hero-title,
+.section-title {
+    font-size: 18pt;
+    margin-bottom: 0.75rem;
+}
+
+.container,
+.hero-container {
+    padding: 0;
+}
+
+.hero-container,
+.about-content,
+.skills-grid,
+.projects-grid,
+.contact-content {
+    display: block;
+}
+
+.project-card,
+.skill-category,
+.timeline-item {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+    break-inside: avoid;
+    margin-bottom: 0.75rem;
+}
+
+.project-card,
+.skill-category,
+.timeline-content {
+    box-shadow: none;
+    border: 1px solid #d1d5db;
+}
+
+.timeline::before,
+.timeline-marker {
+    display: none;
+}
+
+.timeline-item .timeline-content {
+    width: 100%;
+    margin: 0;
+}
+
+h2,
+h3 {
+    break-after: avoid;
+}

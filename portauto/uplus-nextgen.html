@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>유플러스 차세대 테스트 자동화 시스템 개발</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./portfolio-detail.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="portfolio-detail nextgen">
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="title">유플러스 차세대 테스트 자동화 시스템 개발</h1>
+        <div class="migration-flow" aria-label="Python·Selenium에서 TypeScript·Playwright로 전환">
+          <span>Python · Selenium</span>
+          <span aria-hidden="true">→</span>
+          <strong>TypeScript · Playwright</strong>
+        </div>
+        <div class="header-actions">
+          <a class="btn" href="../index.html#projects">주요 프로젝트로 돌아가기</a>
+          <button id="themeToggle" class="btn" type="button">🌙 다크모드</button>
+          <button id="printBtn" class="btn" type="button">🖨️ PDF 저장</button>
+        </div>
+      </div>
+      <nav class="toc container" aria-label="섹션 내비게이션">
+        <ul>
+          <li><a href="#migration">마이그레이션</a></li>
+          <li><a href="#execution-time">POM 구조</a></li>
+          <li><a href="#automation-methods">테스트 실행 시간</a></li>
+          <li><a href="#stack-comparison">마이그레이션 비교</a></li>
+          <li><a href="#summary">전환 및 성과 요약</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container content">
+      <section id="migration">
+        <h2>테스트 자동화 마이그레이션</h2>
+        <p>기존 Python·Selenium 기반 웹 테스트를 TypeScript·Playwright로 마이그레이션했습니다.</p>
+      </section>
+      <section id="execution-time">
+        <h2>POM 구조 적용</h2>
+        <p>POM(Page Object Model) 구조를 적용해 화면 요소와 공통 UI 조작을 페이지 객체에서 관리하도록 구성했습니다. 공통 UI가 변경될 때 관련 페이지 객체를 중심으로 수정해 유지보수 비용을 줄였고, 새 테스트에서는 기존 페이지 객체를 재사용해 스크립트 작성 시간을 단축했습니다.</p>
+      </section>
+      <section id="automation-methods">
+        <h2>테스트 동작 시간 감소</h2>
+        <p>Python·Selenium에서 TypeScript·Playwright로 전환하면서 테스트 실행 시간을 단축했습니다..</p>
+      </section>
+      <section id="stack-comparison">
+        <h2 id="stack-comparison-heading">TypeScript · Playwright 마이그레이션 비교</h2>
+        <table class="project-summary-table" aria-labelledby="stack-comparison-heading">
+          <thead>
+            <tr>
+              <th scope="col">비교 항목</th>
+              <th scope="col">Python · Selenium</th>
+              <th scope="col">TypeScript · Playwright</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">실행 성능</th>
+              <td>HTTP 기반 WebDriver로 실행성능 느림</td>
+              <td>지속적인 프로토콜 연결로 효율적인 브라우저 제어</td>
+            </tr>
+            <tr>
+              <th scope="row">요소 대기</th>
+              <td>명시적·암시적 대기 설정</td>
+              <td>Auto-waiting 기본 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">테스트 안정성</th>
+              <td>별도의 대기 및 예외 처리 구현</td>
+              <td>Auto-waiting 및 자동 재시도 검증 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">코드 품질</th>
+              <td>동적 타입, 선택적 타입 검사</td>
+              <td>정적 타입 검사를 통한 오류 사전 발견</td>
+            </tr>
+            <tr>
+              <th scope="row">병렬 테스트</th>
+              <td>pytest-xdist, Selenium Grid 활용</td>
+              <td>Playwright Test에서 기본 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">브라우저 격리</th>
+              <td>별도 브라우저 세션 구성</td>
+              <td>Browser Context 기본 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">네트워크 제어</th>
+              <td>BiDi, CDP 등을 활용</td>
+              <td>API 요청, Mocking, Interception 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">디버깅</th>
+              <td>로그 및 스크린샷 중심</td>
+              <td>Trace Viewer, Inspector, 영상 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">테스트 리포트</th>
+              <td>별도 라이브러리 활용</td>
+              <td>HTML Reporter 기본 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">API 테스트</th>
+              <td>requests 등 별도 라이브러리 활용</td>
+              <td>APIRequestContext 기본 지원</td>
+            </tr>
+            <tr>
+              <th scope="row">CI/CD 연동</th>
+              <td>외부 테스트 러너 활용</td>
+              <td>자체 테스트 러너 기반 통합</td>
+            </tr>
+            <tr>
+              <th scope="row">모바일 테스트</th>
+              <td>Appium 별도 연계</td>
+              <td>Appium·WebdriverIO 연계</td>
+            </tr>
+            <tr>
+              <th scope="row">멀티 환경 관리</th>
+              <td>별도 실행 환경 및 설정 구성</td>
+              <td>Project 기반 통합 실행 관리</td>
+            </tr>
+            <tr>
+              <th scope="row">테스트 재시도</th>
+              <td>별도 구현 또는 플러그인 활용</td>
+              <td>Retry 옵션 기본 지원</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="summary">
+        <h2>전환 및 성과 요약</h2>
+        <table class="project-summary-table" aria-labelledby="summary-heading">
+          <caption id="summary-heading">유플러스 차세대 테스트 자동화 주요 변경 사항</caption>
+          <thead>
+            <tr>
+              <th scope="col">항목</th>
+              <th scope="col">적용 내용</th>
+              <th scope="col">결과</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">기술 전환</th>
+              <td>기존 Python·Selenium 기반 테스트를  <br>
+                TypeScript·Playwright 환경으로 이관</td>
+                <td>
+                테스트 실행 시간 <strong>30% 단축</strong>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">테스트 실행</th>
+              <td>단위 테스트 적용</td>
+              <td>
+                통합 테스트, 단위 테스트 동시 적용으로 <strong>테스트 안정성 향상</strong>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">구조</th>
+              <td>POM 구조 적용</td>
+              <td>
+                공통 UI 변경에 따른 유지보수 비용 감소<br />
+                기존 구조를 재사용해 테스트 스크립트 작성 시간 단축
+              </td>
+            </tr>
+
+
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <script src="./script.js" defer></script>
+  </body>
+</html>

@@ -76,65 +76,6 @@ document.querySelectorAll('.project-card').forEach(card => {
     });
 });
 
-// 연락처 폼 처리
-const contactForm = document.querySelector('.contact-form');
-if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        // 폼 데이터 수집
-        const name = this.querySelector('input[name="name"]').value;
-        const email = this.querySelector('input[name="email"]').value;
-        const company = this.querySelector('input[name="company"]').value;
-        const message = this.querySelector('textarea[name="message"]').value;
-        
-        // 간단한 유효성 검사
-        if (!name || !email || !message) {
-            showNotification('이름, 이메일, 메시지를 모두 입력해주세요.', 'error');
-            return;
-        }
-        
-        // 이메일 형식 검사
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!emailRegex.test(email)) {
-            showNotification('올바른 이메일 형식으로 입력해주세요.', 'error');
-            return;
-        }
-        
-        // 로딩 상태 표시
-        const submitBtn = this.querySelector('button[type="submit"]');
-        const originalText = submitBtn.textContent;
-        submitBtn.textContent = '메시지 전송 중...';
-        submitBtn.disabled = true;
-        
-        // Formspree로 전송
-        const formData = new FormData(this);
-        fetch(this.action, {
-            method: 'POST',
-            body: formData,
-            headers: {
-                'Accept': 'application/json'
-            }
-        })
-        .then(response => {
-            if (response.ok) {
-                showNotification('문의 메시지가 성공적으로 전송되었습니다! 빠른 시일 내에 답변드리겠습니다.', 'success');
-                this.reset();
-            } else {
-                throw new Error('전송 실패');
-            }
-        })
-        .catch(error => {
-            console.error('전송 오류:', error);
-            showNotification('무료기간이 만료되어 메일을 보낼수 없습니다. 연락처보기로 메일을 보내주세요.', 'error');
-        })
-        .finally(() => {
-            submitBtn.textContent = originalText;
-            submitBtn.disabled = false;
-        });
-    });
-}
-
 // 통계 숫자 애니메이션
 function animateNumbers() {
     const statNumbers = document.querySelectorAll('.stat-number');
