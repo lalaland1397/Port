@@ -172,42 +172,8 @@ if (robotIcon) {
     });
 }
 
-// 프로세스 플로우 애니메이션
-function animateProcessFlow() {
-    const flowItems = document.querySelectorAll('.flow-item');
-    flowItems.forEach((item, index) => {
-        setTimeout(() => {
-            item.style.opacity = '1';
-            item.style.transform = 'translateY(0)';
-        }, index * 500);
-    });
-}
-
-// Hero 섹션 감지
-const heroSection = document.querySelector('.hero');
-if (heroSection) {
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                animateProcessFlow();
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.5 });
-    
-    observer.observe(heroSection);
-}
-
 // 초기 스타일 설정
 document.addEventListener('DOMContentLoaded', function() {
-    // 프로세스 플로우 아이템 초기 스타일
-    const flowItems = document.querySelectorAll('.flow-item');
-    flowItems.forEach(item => {
-        item.style.opacity = '0';
-        item.style.transform = 'translateY(20px)';
-        item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    });
-    
     // 스킬 바 초기 스타일
     const skillBars = document.querySelectorAll('.skill-bar');
     skillBars.forEach(bar => {

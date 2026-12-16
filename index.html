@@ -58,22 +58,50 @@
                     <div class="robot-icon">
                         <i class="fas fa-robot"></i>
                     </div>
-                    <div class="process-flow">
-                        <div class="flow-item">
-                            <i class="fas fa-database"></i>
-                            <span>신규 프로젝트 발생</span>
-                        </div>
-                        <div class="flow-arrow">→</div>
-                        <div class="flow-item">
-                            <i class="fas fa-cogs"></i>
-                            <span>테스트 설계</span>
-                        </div>
-                        <div class="flow-arrow">→</div>
-                        <div class="flow-item">
-                            <i class="fas fa-chart-line"></i>
-                            <span>테스트 자동화 구현</span>
-                        </div>
-                    </div>
+                    <ol class="process-flow" aria-label="테스트 자동화 업무 흐름">
+                        <li class="flow-item">
+                            <strong>요구사항 분석</strong>
+                            <ul>
+                                <li>요구사항 검토 및 테스트 범위 정의</li>
+                                <li>자동화 대상 및 우선순위 선정</li>
+                            </ul>
+                        </li>
+                        <li class="flow-item">
+                            <strong>설계</strong>
+                            <ul>
+                                <li>테스트 전략 수립 및 테스트 케이스 설계</li>
+                                <li>자동화 프레임워크 및 POM 설계</li>
+                            </ul>
+                        </li>
+                        <li class="flow-item">
+                            <strong>구현(코딩)</strong>
+                            <ul>
+                                <li>코드 리뷰, 단위·통합 테스트</li>
+                                <li>단위·API·UI 자동화 코드 구현</li>
+                            </ul>
+                        </li>
+                        <li class="flow-item">
+                            <strong>테스트</strong>
+                            <ul>
+                                <li>기능·통합·E2E·회귀 테스트</li>
+                                <li>자동화 테스트 실행 및 결과 분석</li>
+                            </ul>
+                        </li>
+                        <li class="flow-item">
+                            <strong>배포 및 이행</strong>
+                            <ul>
+                                <li>배포 전후 검증 및 운영 환경 검증</li>
+                                <li>CI/CD 연계 및 Smoke Test 자동화</li>
+                            </ul>
+                        </li>
+                        <li class="flow-item">
+                            <strong>유지보수</strong>
+                            <ul>
+                                <li>변경 영향도 분석 및 회귀 테스트</li>
+                                <li>자동화 스크립트 유지보수 및 커버리지 확대</li>
+                            </ul>
+                        </li>
+                    </ol>
                 </div>
             </div>
         </div>
@@ -299,7 +327,8 @@
                         </div>
                         <a href="portauto/sk-tworld.html" class="btn btn-primary project-link">
                             <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-                            SK Tworld 자동화 포트폴리오
+                            SK Tworld 자동화 포트폴리오 <br>
+                            WITH AI AGENT
                         </a>
                     </div>
                 </div>
