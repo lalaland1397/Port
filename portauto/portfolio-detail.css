@@ -20,6 +20,111 @@
   --section-accent: #567ed0;
 }
 
+.portfolio-detail.sk-tworld {
+  --hero-glow: #22515d;
+  --hero-start: #10192e;
+  --hero-end: #24334c;
+  --section-accent: #138175;
+}
+
+.sk-tworld #architecture,
+.sk-tworld #responsibilities,
+.sk-tworld #working-with-ai {
+  grid-column: 1 / -1;
+}
+
+.sk-tworld .architecture-diagram img {
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+}
+
+.sk-tworld .architecture-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: .75rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.sk-tworld .architecture-details li,
+.sk-tworld .ai-intro {
+  padding: 1rem;
+  border-radius: .75rem;
+  background: var(--card);
+}
+
+.sk-tworld .architecture-details strong {
+  display: block;
+  margin-bottom: .35rem;
+}
+
+.sk-tworld .ai-intro {
+  border-inline-start: 3px solid var(--section-accent);
+}
+
+.sk-tworld .mobile-test-box {
+  margin-block: 1rem;
+  padding: clamp(.75rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--card);
+}
+
+.sk-tworld .mobile-test-box h3 {
+  margin-top: 0;
+}
+
+.sk-tworld .mobile-test-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: .85rem;
+  margin-bottom: 0;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.sk-tworld .mobile-test-steps > li {
+  padding: 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: .85rem;
+  background: var(--bg);
+  break-inside: avoid;
+}
+
+.sk-tworld .mobile-test-steps > li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.sk-tworld .mobile-test-steps h4 {
+  display: inline;
+  margin: 0;
+}
+
+.sk-tworld .mobile-test-steps p,
+.sk-tworld .scenario-example {
+  margin: .65rem 0 0;
+}
+
+.sk-tworld .scenario-example {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .45rem .75rem;
+  padding: .75rem;
+  border-radius: .55rem;
+  background: var(--card);
+}
+
+.sk-tworld .scenario-example dt {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.sk-tworld .scenario-example dd {
+  margin: 0;
+  color: var(--muted);
+}
+
 .portfolio-detail .site-header {
   position: relative;
   color: #fff;
