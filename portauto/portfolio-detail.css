@@ -21,10 +21,20 @@
 }
 
 .portfolio-detail.sk-tworld {
-  --hero-glow: #22515d;
-  --hero-start: #10192e;
-  --hero-end: #24334c;
-  --section-accent: #138175;
+  --hero-glow: #2863be;
+  --hero-start: #101e41;
+  --hero-end: #173d82;
+  --section-accent: #2563c7;
+  --accent: #1d56af;
+  --card: #edf4ff;
+  --border: #d3e0f3;
+}
+
+[data-theme="dark"] .portfolio-detail.sk-tworld {
+  --section-accent: #77aaff;
+  --accent: #95bcff;
+  --card: #101e36;
+  --border: #2a4264;
 }
 
 .sk-tworld #architecture,

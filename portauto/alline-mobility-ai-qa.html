@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alline Mobility 생성형 AI 기반 QA</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      .qa-page {
+        --qa-accent: #07665f;
+        --qa-surface: #fff;
+        --qa-skill: #e7f5f1;
+        background: #eef5f4;
+      }
+      [data-theme="dark"] .qa-page {
+        --qa-accent: #79e4d1;
+        --qa-surface: #14212b;
+        --qa-skill: #183a3b;
+        background: #0b151e;
+      }
+      .qa-page .container { max-width: 1120px; padding-inline: clamp(16px, 4vw, 40px); }
+      .qa-page .header-inner { padding-block: 12px; }
+      .qa-page .header-actions { flex-wrap: wrap; align-items: center; }
+      .qa-page .btn { font: inherit; font-size: .875rem; text-decoration: none; }
+      .qa-page .back-link { margin-inline-end: auto; }
+      .qa-page .btn:focus-visible { outline: 2px solid var(--qa-accent); outline-offset: 3px; }
+      .qa-page .content { padding-top: 24px; }
+      .qa-hero {
+        padding: clamp(28px, 7vw, 72px);
+        border-radius: 24px;
+        background: radial-gradient(ellipse at 95% 0%, #176859, transparent 65%), #102732;
+        color: #fff;
+      }
+      .qa-hero p { margin: 0 0 12px; color: #b2efdf; font-weight: 650; }
+      .qa-hero h1 {
+        max-width: 17em;
+        margin: 0;
+        font-size: clamp(1.875rem, 5vw, 3.5rem);
+        line-height: 1.18;
+        letter-spacing: -.045em;
+        word-break: keep-all;
+        overflow-wrap: anywhere;
+      }
+      .qa-page main section { margin-top: 40px; }
+      .qa-page main h2 { margin-bottom: 16px; font-size: clamp(1.3rem, 3vw, 1.65rem); }
+      .qa-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+        gap: 14px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .qa-cards li, .qa-panel {
+        padding: clamp(18px, 3vw, 26px);
+        background: var(--qa-surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+      }
+      .qa-cards li { color: var(--muted); }
+      .qa-cards strong { display: block; margin-bottom: 5px; color: var(--qa-accent); }
+      .qa-panel p, .qa-panel ul { margin-block: 0 8px; }
+      .qa-panel li + li { margin-top: 5px; }
+      .qa-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
+      .qa-page .project-summary-table { background: var(--qa-surface); min-width: 480px; }
+      .qa-page .project-summary-table :is(th, td) { padding: 12px 16px; border-width: 0 0 1px; }
+      .qa-page .project-summary-table thead th { background: var(--qa-skill); color: var(--fg); }
+      .qa-page .project-summary-table tbody tr:last-child > * { border-bottom: 0; }
+      .qa-page .project-summary-table td:last-child { color: var(--qa-accent); font-weight: 600; }
+      .qa-quote { border-inline-start: 4px solid var(--qa-accent); }
+      .qa-quote blockquote, .qa-quote p { margin: 0; }
+      .qa-quote p { font-size: 1.1rem; font-weight: 600; }
+      @media print {
+        .qa-page, .qa-page .qa-hero { background: #fff; color: #111; }
+        .qa-page .qa-hero { padding: 12px 0; }
+        .qa-page .qa-hero p { color: #333; }
+        .qa-page main section { margin-top: 18px; }
+        .qa-cards li, .qa-quote, .project-summary-table tr { break-inside: avoid; }
+      }
+    </style>
+  </head>
+  <body class="qa-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-actions">
+          <a class="btn back-link" href="./alline-mobility.html">Alline Mobility 포트폴리오로 돌아가기</a>
+          <button id="themeToggle" class="btn" type="button">🌙 다크모드</button>
+          <button id="printBtn" class="btn" type="button">🖨️ PDF 저장</button>
+        </div>
+      </div>
+    </header>
+    <main class="container content">
+      <div class="qa-hero">
+        <p>Alline Mobility</p>
+        <h1>생성형 AI Agent를 활용한 테스트 설계 및 QA 수행</h1>
+      </div>
+      <section id="generative-ai-qa">
+        <h2>주요 업무</h2>
+        <ul class="qa-cards">
+          <li><strong>AI Agent 구성</strong>Prompt Engineering을 통한 금융 도메인 요구사항, 비즈니스 규칙 및 테스트 설계 기준 정의</li>
+          <li><strong>요구사항 분석</strong>Jira 테스트 티켓 및 Acceptance Criteria를 Agent에 적용하여 검증 항목 및 영향 범위 도출</li>
+          <li><strong>테스트 시나리오 설계</strong>AI 기반 테스트 시나리오 생성 후 업무 요건에 따른 검토, 수정 및 보완</li>
+          <li><strong>테스트 수행</strong>Business Flow 기반 Integration 및 E2E 테스트 수행</li>
+          <li><strong>테스트 결과 관리</strong>테스트 결과 검증, 결함 분석 및 글로벌 협업을 위한 영문 테스트 결과 보고</li>
+        </ul>
+        </section>
+      <section class='qa-panel'>
+        <h2>간결한 이력서 버전</h2>
+        <p><strong>생성형 AI 기반 테스트 설계 및 QA 프로세스 고도화</strong></p>
+        <ul>
+          <li>Prompt Engineering을 활용한 도메인 특화 QA Agent 구성 및 테스트 설계 기준 표준화</li>
+          <li>Jira Ticket 및 Acceptance Criteria 기반 요구사항 분석</li>
+          <li>AI 기반 테스트 시나리오 작성, 검토 및 커버리지 보완</li>
+          <li>Integration/E2E 테스트 수행 및 결과 검증</li>
+          <li>영문 테스트 결과 보고 및 글로벌 QA 협업</li>
+        </ul>
+        </section>
+      <section aria-labelledby='qa-process'>
+        <h2 id='qa-process'>업무 프로세스</h2>
+        <div class='qa-table-wrap' role='region' aria-labelledby='qa-process' tabindex='0'>
+        <table class="project-summary-table">
+            <thead>
+              <tr><th scope="col">단계</th><th scope="col">수행 업무</th><th scope="col">활용 기술 및 역량</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1. Agent 구성</th><td>요구사항 명세화 및 테스트 설계 지침 설정</td><td>Prompt Engineering</td></tr>
+              <tr><th scope="row">2. 요구사항 분석</th><td>Jira Ticket 적용 및 검증 범위 도출</td><td>Requirement Analysis</td></tr>
+              <tr><th scope="row">3. 테스트 설계</th><td>시나리오 생성, 검토 및 수정</td><td>AI-assisted Test Design</td></tr>
+              <tr><th scope="row">4. 테스트 수행</th><td>통합 및 E2E 테스트 수행</td><td>Manual Testing</td></tr>
+              <tr><th scope="row">5. 결과 보고</th><td>테스트 결과 확인 및 영문 보고</td><td>Test Reporting</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class='qa-panel qa-quote'>
+        <h2>이력서 핵심 역량 한 줄</h2>
+        <blockquote>
+          <p>생성형 AI Agent를 활용한 요구사항 분석 및 테스트 시나리오 설계부터 통합 테스트 수행, 영문 결과 보고까지의 QA 전반 업무 수행 경험</p>
+        </blockquote>
+      </section>
+    </main>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
